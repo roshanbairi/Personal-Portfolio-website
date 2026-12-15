@@ -7,10 +7,10 @@ import AboutBox from './AboutBox';
 
 
 
- const About = () => {
-      const downloadResume = () => {
-        window.open('/Resume.pdf','_blank');
-      };
+const About = () => {
+    const downloadResume = () => {
+        window.open('/Resume.pdf', '_blank');
+    };
 
 
     return (
@@ -19,26 +19,23 @@ import AboutBox from './AboutBox';
 
             <div className="about__container grid">
                 <img src={Image} alt="" className='about__img' />
-   
+
                 <div className="about__data grid">
                     <div className="about__info">
                         <p className="about__description">
-                            Hello! I'm Roshan, and Iam a frontend  Web developer skilled in building responsive 
-                            and dynamic web interfaces using React.js, JavaScript, HTML, and CSS. I have hands-on knowledge of AWS services,
-                            which helps me understand how to deploy and manage modern web applications in the cloud. 
-                            I'm passionate about clean code, performance optimization, and delivering great user experiences.
+                            Hello! I'm Roshan, a Cloud Engineer with 1-2 years of experience working with AWS infrastructure, cloud operations, system monitoring, and Python automation. I also have hands-on experience with React.js, JavaScript, HTML, and CSS, enabling me to build responsive and dynamic web applications. I'm passionate about cloud technologies, automation, application performance, and creating reliable, scalable solutions. I enjoy learning new technologies and solving real-world technical challenges across cloud infrastructure and frontend development.
                         </p>
                         <ul className="about__list">
                             <li>JavaScript (ES6+)</li>
                             <li>React.js</li>
                             <li>Node.js</li>
-                            
+
                         </ul>
                         <button className="btn" onClick={downloadResume}>Donwload CV</button>
-                        
+
                     </div>
 
-                    { <div className="about__skills grid">
+                    {<div className="about__skills grid">
                         <div className="skills__data">
                             <div className="skills__titles">
                                 <h3 className="skills__name">Development</h3>
@@ -75,10 +72,10 @@ import AboutBox from './AboutBox';
                                 <span className="skills__percentage photography">
 
                                 </span>
-                                
+
                             </div>
                         </div>
-                    </div> }
+                    </div>}
                 </div>
             </div>
 
